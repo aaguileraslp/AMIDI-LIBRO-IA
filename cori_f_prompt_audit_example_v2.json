@@ -1,0 +1,71 @@
+{
+  "audit_id": "urn:uuid:11111111-2222-3333-4444-555555555555",
+  "prov": {
+    "entity": {
+      "e1": {
+        "prov:label": "transcript_001.txt"
+      }
+    },
+    "activity": {
+      "a1": {
+        "prov:label": "LLM_prompt_call",
+        "prov:startedAtTime": "2025-08-20T12:00:00Z"
+      }
+    },
+    "agent": {
+      "ag1": {
+        "prov:label": "researcher_ana"
+      }
+    }
+  },
+  "timestamp": "2025-08-20T12:00:05Z",
+  "project_id": "PROJ_CORIF_001",
+  "study_id": "STUDY_ETESSE_CASE",
+  "case_id": "DOC_CHAPTER2_001",
+  "session_id": "sess_20250820_01",
+  "user_id": "researcher_ana",
+  "model_name": "gpt-4o",
+  "model_version": "2025-08-01-rc1",
+  "system_prompt": "Eres un analista cualitativo experto. Usa únicamente los datos proporcionados.",
+  "prompt_template_id": "CORIF_PROMPT_V2",
+  "prompt": "Contexto: transcripción entrevista sobre educación rural. Tarea: propone 5 códigos descriptivos y cita ejemplos.",
+  "retrieved_chunks": [
+    "transcript_001_par3"
+  ],
+  "response_text": "1. 'acceso_educacion' — 'no tenemos maestro en mi pueblo' ...",
+  "tokens_input": 420,
+  "tokens_output": 180,
+  "parameters": {
+    "temperature": 0.1,
+    "max_tokens": 400
+  },
+  "response_confidence": null,
+  "uncertainty_metrics": {
+    "entropy": 3.8
+  },
+  "human_reviewed": true,
+  "reviewer_id": "principal_investigator",
+  "review_timestamp": "2025-08-20T12:45:12Z",
+  "review_decision": "modified",
+  "review_comments": "Se unificaron códigos por solapamiento.",
+  "actions_taken": "Actualización de códigos; revalidación en muestra aleatoria.",
+  "pii_present": false,
+  "anonymization_method": null,
+  "legal_flags": [],
+  "storage_location": "s3://research-bucket/cori-f/logs/2025/08/20/sess_20250820_01.json",
+  "retention_policy_days": 1825,
+  "checksum": "sha256:abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789",
+  "ro_crate": {
+    "@graph": [
+      {
+        "@id": "./",
+        "name": "CORI-F run 2025-08-20",
+        "hasPart": [
+          "transcript_001.txt",
+          "sess_20250820_01.json"
+        ]
+      }
+    ]
+  },
+  "notes": "Registro de ejemplo."
+}
